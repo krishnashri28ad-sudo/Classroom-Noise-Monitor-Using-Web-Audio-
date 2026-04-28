@@ -1,5 +1,6 @@
 # Classroom-Noise-Monitor-Using-Web-Audio-
 A web-based Classroom Noise Monitor that uses real-time audio input to detect and classify noise levels (Quiet, Normal, Loud) with visual feedback and alerts.
+
 📌 Description
 The Classroom Noise Monitor is a web-based application that detects and analyzes classroom noise levels in real time using the device microphone. It classifies noise as Quiet, Normal, or Loud and provides visual feedback and alerts to help maintain a focused learning environment.
 
